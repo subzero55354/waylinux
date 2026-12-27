@@ -2,8 +2,6 @@
 
 A Void Linux based distro with KDE Plasma and KDE apps.
 
-**Status:** experimental. Installing to disk is not yet confirmed to work.
-
 ## Features
 - KDE Plasma desktop
 - `winstall` command for installing software
@@ -17,6 +15,6 @@ chmod +x build-distro.sh
 sudo ./build-distro.sh
 ```
 
-## Live login
+## Live login on tty
 Username: `anon`
 Password: `voidlinux`
